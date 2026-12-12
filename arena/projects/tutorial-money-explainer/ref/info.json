@@ -1,0 +1,12 @@
+{
+  "source": "/home/user/claude-copy-style/arena/tests/fixtures/reference-sample.mp4",
+  "link": null,
+  "note": "Fixture built with FFmpeg for this tutorial: 4 hard-cut segments on a 9:16 canvas. 30 fps.",
+  "from": 0,
+  "seconds": 9,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "shape": "vertical",
+  "total": 9
+}

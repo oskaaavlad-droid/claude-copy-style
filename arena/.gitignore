@@ -1,0 +1,20 @@
+# Generated in the sandbox — restored by `bash arena/bootstrap.sh` (never commit binaries or installs)
+node_modules/
+.vendor/
+package-lock.json
+
+# Reference video content (someone else's video): commit it only if you have the right to
+reference-videos/*
+!reference-videos/README.md
+
+# Per project: video files and renders (sources — style cards, study JSON, sheets, HTML — ARE committed)
+projects/*/reference/study.mp4
+projects/*/reference/source.*
+projects/*/renders/
+projects/*/.hyperframes/
+projects/*/example/.hyperframes/
+# (fonts are NOT copied into projects: fonts.css links to arena/vendor/fonts; the local GSAP copy IS committed)
+projects/_*/
+
+# Test output
+tests/out/

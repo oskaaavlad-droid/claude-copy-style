@@ -1,0 +1,18 @@
+{
+  "note": "share = % of all pixels sampled; footage colours (skin, a room) count too, so read them against the sheets",
+  "from": 0,
+  "to": 9,
+  "main": [
+    {
+      "hex": "#231D1B",
+      "share": 77.3,
+      "saturated": false
+    },
+    {
+      "hex": "#EFD03B",
+      "share": 21.3,
+      "saturated": true
+    }
+  ],
+  "accents": []
+}

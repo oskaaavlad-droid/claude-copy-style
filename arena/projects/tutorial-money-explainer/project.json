@@ -1,0 +1,10 @@
+{
+  "name": "tutorial-money-explainer",
+  "createdAt": "2026-12-12T19:33:00.000Z",
+  "shape": "vertical",
+  "studied": { "from": 0, "seconds": 9, "total": 9 },
+  "renders": 1,
+  "edition": "arena",
+  "engine": "hyperframes@0.9.40",
+  "note": "The worked example committed with the Arena edition. measured/compare.json is the proof; renders/ is ignored by Git (rebuild with: node cs.mjs render — the render budget is in renders/.count)."
+}

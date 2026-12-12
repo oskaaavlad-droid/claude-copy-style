@@ -1,0 +1,116 @@
+<!doctype html>
+<!--
+  Tutorial: "the money explainer" — an ORIGINAL example in the style of
+  arena/tests/fixtures/reference-sample.mp4 (measured/ has every number this file uses).
+
+  What it copies (and where the number came from):
+  - palette         #231D1B canvas, #F4F4F2 type, #EFD03B accent       measured/colors.json (77 % / 21 % shares)
+  - type            Inter 900, tight tracking; Inter 700 tracked-out caps  frames at 1 s / 3 s / 5.2 s
+  - arrangement     headline block above centre; a giant number with a caption under it;
+                    a small card of list rows; the last word alone, zoomed          frames + measured/layout.json
+  - editing speed   a hard cut every ~2.2 s (4 segments in 9 s → 13.3 changes/min)   measured/cuts.json
+  - transitions     hard cuts; the last shot punches in instead of cutting             cuts.json + measure events
+  - motion          0.35 s power3.out entrances, 0.22 s power2.in exits                motion.json + 12 fps bursts
+  - what it avoids  no lower thirds, one accent colour at a time                       sheets 0.0-9.0s
+
+  New content only: new words ("SAVE 3 MONTHS"), a different number (3), three different rows.
+  Local only: GSAP from assets/vendor/, fonts from assets/fonts/fonts.css (both offline).
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>tutorial-money-explainer</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/fonts/fonts.css" />
+<style>
+  :root {
+    --bg: #231D1B;        /* measured canvas */
+    --ink: #F4F4F2;       /* measured type */
+    --accent: #EFD03B;    /* measured accent */
+    --head: 'Inter', sans-serif;
+    --body: 'Inter', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); font-family: var(--body); color: var(--ink); }
+  .fill { position: absolute; inset: 0; }
+  .center { display: flex; align-items: center; justify-content: center; }
+
+  /* 1 · headline, like the reference's first card: two lines, the second in the accent */
+  #hook .in { padding: 0 96px; }
+  #hook .l1 { font: 900 156px/0.96 var(--head); letter-spacing: -0.03em; }
+  #hook .l2 { font: 900 156px/0.96 var(--head); letter-spacing: -0.03em; color: var(--accent); }
+  #hook .kick { font: 700 40px/1 var(--body); letter-spacing: 0.3em; color: var(--accent); margin-top: 44px; }
+
+  /* 2 · the number card: the whole frame flips to the accent, numbers go dark */
+  #number .in { position: absolute; inset: 0; background: var(--accent); color: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #number .num { font: 900 470px/0.9 var(--head); letter-spacing: -0.04em; }
+  #number .cap { font: 700 46px/1 var(--body); letter-spacing: 0.26em; margin-top: 30px; }
+
+  /* 3 · the list card: a rounded panel with three rows, dots in the accent */
+  #rows .in { position: absolute; left: 90px; right: 90px; top: 680px; background: #1E1E1E; border-radius: 28px; padding: 64px 70px; }
+  #rows .row { display: flex; align-items: center; gap: 34px; font: 700 62px/1 var(--body); padding: 26px 0; }
+  #rows .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--accent); }
+
+  /* 4 · the punch-in: one word, then the camera pushes in (no cut) */
+  #punch .in { font: 900 190px/1 var(--head); letter-spacing: -0.02em; }
+  #punch .in b { color: var(--accent); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="tutorial" data-width="1080" data-height="1920" data-fps="30" data-rate="30" data-start="0" data-duration="8" data-shape="vertical">
+
+  <div id="hook" class="clip fill center" data-start="0" data-duration="2.3" data-track-index="1" style="z-index:2">
+    <div class="in">
+      <div class="l1">SAVE 3</div>
+      <div class="l2">MONTHS</div>
+      <div class="kick">OF WORK</div>
+    </div>
+  </div>
+
+  <div id="number" class="clip fill" data-start="2.3" data-duration="2.1" data-track-index="2" style="z-index:3">
+    <div class="in"><div class="num">3</div><div class="cap">THINGS TO CUT</div></div>
+  </div>
+
+  <div id="rows" class="clip fill" data-start="4.4" data-duration="2.2" data-track-index="3" style="z-index:4">
+    <div class="in">
+      <div class="row"><span class="dot"></span><span>Plan the first 3 seconds</span></div>
+      <div class="row"><span class="dot"></span><span>Cut every 2 seconds</span></div>
+      <div class="row"><span class="dot"></span><span>End on one word</span></div>
+    </div>
+  </div>
+
+  <div id="punch" class="clip fill center" data-start="6.6" data-duration="1.4" data-track-index="5" style="z-index:6">
+    <div class="in">THE <b>STYLE</b></div>
+  </div>
+
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+
+  // 1 · hook: two lines slam up one after the other (0.35 s / power3.out), the kicker follows
+  tl.fromTo('#hook .l1', { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, 0.06);
+  tl.fromTo('#hook .l2', { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, 0.16);
+  tl.fromTo('#hook .kick', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: 'power3.out' }, 0.44);
+  tl.to('#hook .in', { y: -60, opacity: 0, duration: 0.22, ease: 'power2.in' }, 2.05);
+
+  // 2 · colour flip: the number card lands with a hard scale pop, then holds (the reference's 2.2 s beat)
+  tl.fromTo('#number .in', { scale: 1.06, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.18, ease: 'power3.out' }, 2.3);
+  tl.fromTo('#number .num', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: 'power3.out' }, 2.36);
+  tl.to('#number .in', { opacity: 0, duration: 0.14, ease: 'none' }, 4.26);
+
+  // 3 · rows: the panel arrives, rows stagger 0.12 s
+  tl.fromTo('#rows .in', { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, 4.4);
+  tl.fromTo('#rows .row', { x: -50, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: 'power2.out', stagger: 0.12 }, 4.62);
+  tl.to('#rows .in', { y: -80, opacity: 0, duration: 0.2, ease: 'power2.in' }, 6.4);
+
+  // 4 · punch-in: the word appears, then a slow push (scale), no cut — the reference's closing move
+  tl.fromTo('#punch .in', { scale: 0.94, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: 'power3.out' }, 6.6);
+  tl.to('#punch .in', { scale: 1.12, duration: 1.3, ease: 'none' }, 6.75);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines['tutorial'] = tl;
+</script>
+</body>
+</html>

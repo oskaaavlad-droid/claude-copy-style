@@ -1,0 +1,39 @@
+{
+  "name": "claude-copy-style-arena",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Copy a video's editing style inside Arena AI Agent Mode: frame-by-frame study, a machine-readable Style Card, and an original MP4 rendered offline with HyperFrames.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "check": "node bin/cs.mjs check",
+    "test": "bash scripts/smoke-test.sh",
+    "verify": "node scripts/verify-deps.mjs"
+  },
+  "dependencies": {
+    "@fontsource/archivo-black": "5.3.1",
+    "@fontsource/eb-garamond": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@fontsource/lato": "5.3.1",
+    "@fontsource/league-gothic": "5.3.1",
+    "@fontsource/montserrat": "5.3.1",
+    "@fontsource/nunito": "5.3.1",
+    "@fontsource/open-sans": "5.3.1",
+    "@fontsource/oswald": "5.3.1",
+    "@fontsource/outfit": "5.3.1",
+    "@fontsource/playfair-display": "5.3.1",
+    "@fontsource/poppins": "5.3.1",
+    "@fontsource/roboto": "5.3.1",
+    "@fontsource/source-code-pro": "5.3.2",
+    "@fontsource/space-mono": "5.3.1",
+    "@sparticuz/chromium": "121.0.0",
+    "@ffprobe-installer/ffprobe": "2.1.2",
+    "hyperframes": "0.9.40",
+    "puppeteer-core": "25.10.0"
+  }
+}

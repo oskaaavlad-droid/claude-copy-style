@@ -1,0 +1,195 @@
+{
+  "schema": "style-card/1.0",
+  "name": "tutorial-money-explainer",
+  "status": "verified",
+  "reference": {
+    "source": "/home/user/claude-copy-style/arena/tests/fixtures/reference-sample.mp4",
+    "link": null,
+    "title": "Fixture: vertical money explainer (built with FFmpeg for this tutorial)",
+    "creator": "arena edition fixture",
+    "studied": "0:00-0:09",
+    "shape": "vertical",
+    "fps": 30,
+    "totalDuration": 9
+  },
+  "palette": {
+    "background": "#231D1B",
+    "type": "#F4F4F2",
+    "accent": "#EFD03B",
+    "card": "#1E1E1E",
+    "measured": [
+      {
+        "hex": "#231D1B",
+        "share": 77.3,
+        "role": "background"
+      },
+      {
+        "hex": "#EFD03B",
+        "share": 21.3,
+        "role": "accent"
+      },
+      {
+        "hex": "#F4F4F2",
+        "share": 0.4,
+        "role": "type",
+        "note": "white type is a small share of pixels (thin areas average into the background at this sampling rate): read it from the frames at 1 s / 5.2 s, where the headline fills the middle third."
+      }
+    ]
+  },
+  "typography": {
+    "display": {
+      "family": "Inter",
+      "weight": 900,
+      "tracking": -0.03,
+      "uppercase": true
+    },
+    "body": {
+      "family": "Inter",
+      "weight": 700,
+      "tracking": 0.26,
+      "uppercase": true
+    },
+    "notes": "One grotesque for everything, at two weights: 900 for the words that carry the shot, 700 tracked-out for the small captions. The reference's exact font cannot be told from stills; Inter is the close match."
+  },
+  "motion": {
+    "entrance": {
+      "kind": "slide-up",
+      "seconds": 0.35,
+      "ease": "power3.out",
+      "distance": 90,
+      "stagger": 0.1
+    },
+    "exit": {
+      "kind": "slide-up",
+      "seconds": 0.22,
+      "ease": "power2.in",
+      "distance": 60
+    },
+    "transition": {
+      "kind": "cut",
+      "seconds": 0
+    },
+    "camera": {
+      "kind": "punch-in",
+      "scale": 1.12,
+      "seconds": 1.3
+    },
+    "measured": {
+      "counts": {
+        "cut": 3,
+        "flash": 0,
+        "appear": 0,
+        "disappear": 0,
+        "change": 0,
+        "hold": 3
+      },
+      "holds": {
+        "longest_s": 2.4,
+        "median_s": 2.4,
+        "count": 3
+      },
+      "look": {
+        "luma": 69.3,
+        "contrast": 24.2,
+        "saturation": 0.317,
+        "bw_share": 0.5,
+        "warmth": 45.8
+      }
+    }
+  },
+  "rhythm": {
+    "cutsPerMinute": 13.3,
+    "averageShot": 3,
+    "longestHold": 4.4,
+    "graphicDuration": 2.2,
+    "busy": "one thing at a time"
+  },
+  "layout": {
+    "mainTypeSize": 0.081,
+    "margins": 0.089,
+    "anchor": "centred",
+    "person": "none",
+    "cells": [
+      [
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F"
+      ],
+      [
+        "#2D221F",
+        "#2C211E",
+        "#2C211E",
+        "#2C211E",
+        "#2C211E",
+        "#2D221F"
+      ],
+      [
+        "#2E2320",
+        "#352A27",
+        "#312726",
+        "#342928",
+        "#332825",
+        "#2E2320"
+      ],
+      [
+        "#312723",
+        "#453B37",
+        "#493D34",
+        "#50443B",
+        "#433835",
+        "#302622"
+      ],
+      [
+        "#2D221F",
+        "#2A201C",
+        "#3D2F21",
+        "#3C2E20",
+        "#2A201C",
+        "#2D221F"
+      ],
+      [
+        "#2D221F",
+        "#2D221F",
+        "#2E2320",
+        "#2E2320",
+        "#2D221F",
+        "#2D221F"
+      ],
+      [
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F"
+      ],
+      [
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F",
+        "#2D221F"
+      ]
+    ]
+  },
+  "signatureMoves": [
+    "Colour flip: the frame cuts from the dark canvas to a full accent card at the 2.4 s beat, and the number goes dark on it. (index.html #number, hard cut, 0.18 s scale pop)",
+    "Giant number with a tracked-out caption under it: 3 at 470 design units, the caption at 0.26 em. (index.html #number .num)",
+    "Closing punch-in instead of a cut: the last word appears and the camera pushes 12 % over 1.3 s. (index.html #punch, scale 1.12, ease none)"
+  ],
+  "never": [
+    "no lower thirds or corner logos",
+    "never more than one accent colour on screen",
+    "no slow crossfades: every shot change is a hard cut",
+    "nothing centred and tiny: the type fills its third of the frame"
+  ],
+  "leftOut": [
+    "the reference footage (this fixture is graphics-only)",
+    "the exact original font — Inter is a close match",
+    "the sound: the studied stretch is video-only"
+  ]
+}

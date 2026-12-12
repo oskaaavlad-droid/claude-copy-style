@@ -1,0 +1,67 @@
+{
+  "note": "HyperFrames measure: when things change on screen and what the look is. Times are seconds into ref/study.mp4.",
+  "from": 0,
+  "to": 9,
+  "events": [
+    {
+      "type": "hold",
+      "frame": 0,
+      "t": 0,
+      "seconds": 2.4
+    },
+    {
+      "type": "cut",
+      "frame": 72,
+      "t": 2.4,
+      "magnitude": 157.3
+    },
+    {
+      "type": "hold",
+      "frame": 72,
+      "t": 2.4,
+      "seconds": 2.2
+    },
+    {
+      "type": "cut",
+      "frame": 138,
+      "t": 4.6,
+      "magnitude": 172.4
+    },
+    {
+      "type": "hold",
+      "frame": 138,
+      "t": 4.6,
+      "seconds": 2.4
+    },
+    {
+      "type": "cut",
+      "frame": 210,
+      "t": 7,
+      "magnitude": 21.2
+    }
+  ],
+  "counts": {
+    "cut": 3,
+    "flash": 0,
+    "appear": 0,
+    "disappear": 0,
+    "change": 0,
+    "hold": 3
+  },
+  "holds": {
+    "longest_s": 2.4,
+    "median_s": 2.4,
+    "count": 3
+  },
+  "look": {
+    "luma": 69.3,
+    "contrast": 24.2,
+    "saturation": 0.317,
+    "bw_share": 0.5,
+    "warmth": 45.8
+  },
+  "strips": [
+    "/home/user/claude-copy-style/arena/projects/tutorial-money-explainer/.hyperframes/measure/events/events-0-9s.png",
+    "/home/user/claude-copy-style/arena/projects/tutorial-money-explainer/.hyperframes/measure/events/events-0-9s.png"
+  ]
+}

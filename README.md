@@ -68,6 +68,25 @@ This is a small slice of the full system, on purpose. It copies a style and prov
 
 Tell Claude what happened. It knows how to fix the usual stuff (a missing tool, a blocked download, a failed render). If a link won't download (Instagram and TikTok sometimes block it), save the video to your computer and drag the file in instead. The full check it runs is `node style.mjs check`.
 
+## Using it in Arena AI Agent Mode (this sandbox)
+
+An adapted edition lives in **`arena/`** and runs here with no desktop and no installs of your own. It prepares Node,
+FFmpeg, Chromium, yt-dlp, GSAP and 17 font families inside the sandbox, studies a reference frame by frame, writes a
+Style Card (fonts, colours, animation, transitions, editing speed, layout) and renders an original MP4 with HyperFrames —
+all offline after setup.
+
+```bash
+bash arena/bootstrap.sh            # once per sandbox: prepare + check
+```
+
+Read `arena/README.md` for the human guide, `arena/AGENT.md` for the agent playbook, and
+`arena/skills/copy-video-style/SKILL.md` for the skill itself. One limit is worth knowing before you start: Arena's
+sandbox cannot reach YouTube, TikTok or Instagram, so a link is read with `fetch_page` (title, chapters, transcript) and
+the video file itself has to be in the repository (`arena/reference-videos/`). The worked example in
+`arena/projects/tutorial-money-explainer/` shows the whole flow, including the measured proof that the copy matches.
+
+The original skill below is unchanged and is still the right thing on your own computer.
+
 ## For Claude: installing this skill
 
 1. Download this repo: `git clone --depth 1 https://github.com/jasonc00person/claude-copy-style ~/claude-copy-style` (no git? download `https://github.com/jasonc00person/claude-copy-style/archive/refs/heads/main.zip` and unzip it there).

@@ -1,0 +1,127 @@
+{
+  "checkedAt": "2026-12-12T19:33:57.081Z",
+  "reference": {
+    "file": "ref/study.mp4",
+    "seconds": 9,
+    "pace": {
+      "changes": 2,
+      "adjusted_changes": 2,
+      "per_minute": 13.3,
+      "at": [
+        2.4,
+        4.6
+      ]
+    },
+    "look": {
+      "luma": 69.3,
+      "contrast": 24.2,
+      "saturation": 0.317,
+      "bw_share": 0.5,
+      "warmth": 45.8
+    },
+    "events": {
+      "counts": {
+        "cut": 3,
+        "flash": 0,
+        "appear": 0,
+        "disappear": 0,
+        "change": 0,
+        "hold": 3
+      },
+      "holds": {
+        "longest_s": 2.4,
+        "median_s": 2.4,
+        "count": 3
+      }
+    },
+    "palette": [
+      {
+        "hex": "#231D1B",
+        "share": 77.3
+      },
+      {
+        "hex": "#EFD03B",
+        "share": 21.3
+      }
+    ]
+  },
+  "example": {
+    "file": "renders/example.mp4",
+    "seconds": 8,
+    "shape": "vertical",
+    "pace": {
+      "changes": 2,
+      "adjusted_changes": 2,
+      "per_minute": 15,
+      "at": [
+        2.33,
+        2.37
+      ]
+    },
+    "look": {
+      "luma": 74.2,
+      "contrast": 27.9,
+      "saturation": 0.359,
+      "bw_share": 0,
+      "warmth": 51.1
+    },
+    "events": {
+      "counts": {
+        "cut": 1,
+        "flash": 0,
+        "appear": 0,
+        "disappear": 1,
+        "change": 2,
+        "hold": 4
+      },
+      "holds": {
+        "longest_s": 1.77,
+        "median_s": 1.43,
+        "count": 4
+      }
+    },
+    "palette": [
+      {
+        "hex": "#201B18",
+        "share": 73.3
+      },
+      {
+        "hex": "#EDCF38",
+        "share": 24.9
+      }
+    ]
+  },
+  "verdict": {
+    "pace": {
+      "ref": 13.3,
+      "example": 15,
+      "verdict": "matches"
+    },
+    "luma": {
+      "ref": 69.3,
+      "example": 74.2,
+      "verdict": "matches"
+    },
+    "contrast": {
+      "ref": 24.2,
+      "example": 27.9,
+      "verdict": "matches"
+    },
+    "saturation": {
+      "ref": 0.317,
+      "example": 0.359,
+      "verdict": "matches"
+    },
+    "warmth": {
+      "ref": 45.8,
+      "example": 51.1,
+      "verdict": "matches"
+    },
+    "palette": {
+      "refColors": 2,
+      "exampleColors": 2,
+      "matched": 2,
+      "verdict": "matches"
+    }
+  }
+}
