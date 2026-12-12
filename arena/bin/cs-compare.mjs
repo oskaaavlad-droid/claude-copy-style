@@ -18,7 +18,7 @@ const o = parseArgs(process.argv.slice(2));
 inProject();
 const env = requireTools();
 const inf = projectInfo();
-const render = path.resolve(o._[1] || 'renders/example.mp4');
+const render = path.resolve(o._[0] || 'renders/example.mp4');
 if (!fs.existsSync(render)) die(`No render yet at ${render}: node cs.mjs render`);
 const ref = 'ref/study.mp4';
 if (!fs.existsSync(ref)) die('No ref/study.mp4: bring the reference in first (node cs.mjs reference)');

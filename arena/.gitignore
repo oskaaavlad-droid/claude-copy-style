@@ -13,7 +13,7 @@ projects/*/reference/source.*
 projects/*/renders/
 projects/*/.hyperframes/
 projects/*/example/.hyperframes/
-# (fonts are NOT copied into projects: fonts.css links to arena/vendor/fonts; the local GSAP copy IS committed)
+# (fonts ARE copied into projects by `cs-card fonts-css --families "..."`: HyperFrames rejects ../ asset paths; the local GSAP copy IS committed)
 projects/_*/
 
 # Test output

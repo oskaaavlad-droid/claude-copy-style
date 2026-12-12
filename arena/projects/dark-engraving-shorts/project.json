@@ -1,0 +1,13 @@
+{
+  "name": "dark-engraving-shorts",
+  "createdAt": "2026-12-12T20:07:35.630Z",
+  "shape": "vertical",
+  "studied": {
+    "from": 0,
+    "seconds": 60,
+    "total": 63.4
+  },
+  "renders": 7,
+  "edition": "arena",
+  "engine": "hyperframes@0.9.40"
+}

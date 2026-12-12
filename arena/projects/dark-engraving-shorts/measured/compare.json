@@ -1,0 +1,176 @@
+{
+  "checkedAt": "2026-12-12T20:32:40.505Z",
+  "reference": {
+    "file": "ref/study.mp4",
+    "seconds": 60,
+    "pace": {
+      "changes": 22,
+      "adjusted_changes": 22,
+      "per_minute": 22,
+      "at": [
+        2.57,
+        3.23,
+        4.27,
+        7.1,
+        10.17,
+        13.23,
+        16.2,
+        19.5,
+        20.8,
+        25.6,
+        32.53,
+        34.6,
+        37.6,
+        39,
+        40.07,
+        40.9,
+        45.3,
+        47.47,
+        49.63,
+        50.23,
+        55.1,
+        58.17
+      ]
+    },
+    "look": {
+      "luma": 54,
+      "contrast": 49.5,
+      "saturation": 0.261,
+      "bw_share": 0.06,
+      "warmth": -5
+    },
+    "events": {
+      "counts": {
+        "cut": 40,
+        "flash": 0,
+        "appear": 1,
+        "disappear": 1,
+        "change": 61,
+        "hold": 38
+      },
+      "holds": {
+        "longest_s": 0.8,
+        "median_s": 0.37,
+        "count": 38
+      }
+    },
+    "palette": [
+      {
+        "hex": "#0B100F",
+        "share": 63.8
+      },
+      {
+        "hex": "#2F3231",
+        "share": 5.6
+      },
+      {
+        "hex": "#5F605F",
+        "share": 5.5
+      },
+      {
+        "hex": "#338353",
+        "share": 4.7
+      },
+      {
+        "hex": "#A1A4A2",
+        "share": 4.1
+      },
+      {
+        "hex": "#828282",
+        "share": 3.9
+      },
+      {
+        "hex": "#BFC3C0",
+        "share": 3.1
+      },
+      {
+        "hex": "#4DA26E",
+        "share": 2.4
+      }
+    ]
+  },
+  "example": {
+    "file": "renders/example.mp4",
+    "seconds": 10,
+    "shape": "vertical",
+    "pace": {
+      "changes": 3,
+      "adjusted_changes": 3,
+      "per_minute": 18,
+      "at": [
+        4.4,
+        4.5,
+        5.5
+      ]
+    },
+    "look": {
+      "luma": 36,
+      "contrast": 40.7,
+      "saturation": 0.382,
+      "bw_share": 0.05,
+      "warmth": -7.4
+    },
+    "events": {
+      "counts": {
+        "cut": 3,
+        "flash": 0,
+        "appear": 2,
+        "disappear": 0,
+        "change": 1,
+        "hold": 5
+      },
+      "holds": {
+        "longest_s": 2.2,
+        "median_s": 1.5,
+        "count": 5
+      }
+    },
+    "palette": [
+      {
+        "hex": "#09100E",
+        "share": 81.6
+      },
+      {
+        "hex": "#398B55",
+        "share": 9.9
+      },
+      {
+        "hex": "#F4F6F3",
+        "share": 2.3
+      }
+    ]
+  },
+  "verdict": {
+    "pace": {
+      "ref": 22,
+      "example": 18,
+      "verdict": "matches"
+    },
+    "luma": {
+      "ref": 54,
+      "example": 36,
+      "verdict": "matches"
+    },
+    "contrast": {
+      "ref": 49.5,
+      "example": 40.7,
+      "verdict": "matches"
+    },
+    "saturation": {
+      "ref": 0.261,
+      "example": 0.382,
+      "verdict": "close"
+    },
+    "warmth": {
+      "ref": -5,
+      "example": -7.4,
+      "verdict": "matches"
+    },
+    "palette": {
+      "refColors": 8,
+      "exampleColors": 3,
+      "matched": 2,
+      "verdict": "matches"
+    }
+  }
+}

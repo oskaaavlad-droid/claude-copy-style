@@ -1,0 +1,6 @@
+{
+  "schema": "style-card/1.0",
+  "name": "dark-engraving-shorts-2",
+  "status": "template",
+  "note": "Fill every value from measurements: measured/cuts.json, measured/colors.json, measured/motion.json, measured/layout.json. Then render and compare. See arena/AGENT.md."
+}

@@ -4,138 +4,458 @@
   "title": "Style Card (Arena edition)",
   "description": "The machine-readable half of the one-page style card. Every measurement the render needs lives here; the markdown card is the human page. Values come from study/*.json — never invent them.",
   "type": "object",
-  "required": ["schema", "name", "reference", "palette", "typography", "motion", "rhythm", "layout", "signatureMoves"],
+  "required": [
+    "schema",
+    "name",
+    "reference",
+    "palette",
+    "typography",
+    "motion",
+    "rhythm",
+    "layout",
+    "signatureMoves"
+  ],
   "properties": {
-    "schema": { "const": "style-card/1.0" },
-    "name": { "type": "string", "description": "short style name, e.g. money-explainer-reel" },
-    "status": { "enum": ["template", "draft", "verified"] },
+    "schema": {
+      "const": "style-card/1.0"
+    },
+    "name": {
+      "type": "string",
+      "description": "short style name, e.g. money-explainer-reel"
+    },
+    "status": {
+      "enum": [
+        "template",
+        "draft",
+        "verified"
+      ]
+    },
     "reference": {
       "type": "object",
-      "required": ["source", "studied"],
+      "required": [
+        "source",
+        "studied"
+      ],
       "properties": {
-        "source": { "type": "string", "description": "file path or link" },
-        "link": { "type": ["string", "null"] },
-        "title": { "type": ["string", "null"] },
-        "creator": { "type": ["string", "null"] },
-        "studied": { "type": "string", "description": "the stretch studied, e.g. 0:00-1:00" },
-        "shape": { "enum": ["landscape", "vertical", "square"] },
-        "fps": { "type": "number" },
-        "totalDuration": { "type": ["number", "null"] }
+        "source": {
+          "type": "string",
+          "description": "file path or link"
+        },
+        "link": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "creator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "studied": {
+          "type": "string",
+          "description": "the stretch studied, e.g. 0:00-1:00"
+        },
+        "shape": {
+          "enum": [
+            "landscape",
+            "vertical",
+            "square"
+          ]
+        },
+        "fps": {
+          "type": "number"
+        },
+        "totalDuration": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
       }
     },
     "palette": {
       "type": "object",
-      "required": ["background", "type"],
+      "required": [
+        "background",
+        "type"
+      ],
       "properties": {
-        "background": { "$ref": "#/$defs/hex" },
-        "type": { "$ref": "#/$defs/hex" },
-        "accent": { "$ref": "#/$defs/hex" },
-        "secondAccent": { "$ref": "#/$defs/hex" },
-        "card": { "$ref": "#/$defs/hex" },
+        "background": {
+          "$ref": "#/$defs/hex"
+        },
+        "type": {
+          "$ref": "#/$defs/hex"
+        },
+        "accent": {
+          "$ref": "#/$defs/hex"
+        },
+        "secondAccent": {
+          "$ref": "#/$defs/hex"
+        },
+        "card": {
+          "$ref": "#/$defs/hex"
+        },
         "measured": {
           "type": "array",
           "description": "what measured/colors.json found, with the role you assigned",
-          "items": { "type": "object", "properties": { "hex": { "$ref": "#/$defs/hex" }, "share": { "type": "number" }, "role": { "enum": ["background", "type", "accent", "second accent", "footage", "other"] } } }
+          "items": {
+            "type": "object",
+            "properties": {
+              "hex": {
+                "$ref": "#/$defs/hex"
+              },
+              "share": {
+                "type": "number"
+              },
+              "role": {
+                "enum": [
+                  "background",
+                  "type",
+                  "accent",
+                  "second accent",
+                  "footage",
+                  "other"
+                ]
+              }
+            }
+          }
+        },
+        "accentBright": {
+          "$ref": "#/$defs/hex"
+        },
+        "engraving": {
+          "$ref": "#/$defs/hex"
         }
       }
     },
     "typography": {
       "type": "object",
-      "required": ["display", "body"],
+      "required": [
+        "display",
+        "body"
+      ],
       "properties": {
-        "display": { "$ref": "#/$defs/font" },
-        "body": { "$ref": "#/$defs/font" },
-        "mono": { "$ref": "#/$defs/font" },
-        "notes": { "type": "string", "description": "what it looks like in the reference and how close the match is" }
+        "display": {
+          "$ref": "#/$defs/font"
+        },
+        "body": {
+          "$ref": "#/$defs/font"
+        },
+        "mono": {
+          "$ref": "#/$defs/font"
+        },
+        "notes": {
+          "type": "string",
+          "description": "what it looks like in the reference and how close the match is"
+        },
+        "language": {
+          "enum": [
+            "en",
+            "ru",
+            "es",
+            "de",
+            "fr"
+          ]
+        }
       }
     },
     "motion": {
       "type": "object",
       "description": "how things move. Durations in seconds (3 decimals), eases as GSAP names.",
-      "required": ["entrance", "exit"],
+      "required": [
+        "entrance",
+        "exit"
+      ],
       "properties": {
-        "entrance": { "$ref": "#/$defs/move" },
-        "exit": { "$ref": "#/$defs/move" },
+        "entrance": {
+          "$ref": "#/$defs/move"
+        },
+        "exit": {
+          "$ref": "#/$defs/move"
+        },
         "transition": {
           "type": "object",
           "properties": {
-            "kind": { "enum": ["cut", "flash", "wipe", "zoom", "slide", "crossfade", "none"] },
-            "seconds": { "type": "number" }
+            "kind": {
+              "enum": [
+                "cut",
+                "flash",
+                "wipe",
+                "zoom",
+                "slide",
+                "crossfade",
+                "none"
+              ]
+            },
+            "seconds": {
+              "type": "number"
+            }
           }
         },
         "camera": {
           "type": "object",
           "properties": {
-            "kind": { "enum": ["still", "punch-in", "slow-push", "whip", "shake", "handheld"] },
-            "scale": { "type": "number", "description": "e.g. 1.06 for a 6 % punch-in" },
-            "seconds": { "type": "number" }
+            "kind": {
+              "enum": [
+                "still",
+                "punch-in",
+                "slow-push",
+                "whip",
+                "shake",
+                "handheld"
+              ]
+            },
+            "scale": {
+              "type": "number",
+              "description": "e.g. 1.06 for a 6 % punch-in"
+            },
+            "seconds": {
+              "type": "number"
+            }
           }
         },
         "measured": {
           "type": "object",
           "description": "what measured/motion.json measured, kept verbatim for reference",
           "properties": {
-            "counts": { "type": "object" },
-            "holds": { "type": "object" },
-            "look": { "type": "object" }
+            "counts": {
+              "type": "object"
+            },
+            "holds": {
+              "type": "object"
+            },
+            "look": {
+              "type": "object"
+            }
+          }
+        },
+        "card": {
+          "type": "object",
+          "description": "a full-frame colour card that slams in (white flash, then the card)",
+          "properties": {
+            "kind": {
+              "enum": [
+                "flash",
+                "wipe",
+                "slam",
+                "none"
+              ]
+            },
+            "sequence": {
+              "type": "string"
+            },
+            "seconds": {
+              "type": "number"
+            }
+          }
+        },
+        "countUp": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "ease": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            }
           }
         }
       }
     },
     "rhythm": {
       "type": "object",
-      "required": ["cutsPerMinute", "averageShot"],
+      "required": [
+        "cutsPerMinute",
+        "averageShot"
+      ],
       "properties": {
-        "cutsPerMinute": { "type": "number" },
-        "averageShot": { "type": "number", "description": "seconds" },
-        "longestHold": { "type": "number" },
-        "graphicDuration": { "type": "number", "description": "typical seconds a graphic stays up" },
-        "busy": { "enum": ["one thing at a time", "two layers", "stacked"] }
+        "cutsPerMinute": {
+          "type": "number"
+        },
+        "averageShot": {
+          "type": "number",
+          "description": "seconds"
+        },
+        "longestHold": {
+          "type": "number"
+        },
+        "graphicDuration": {
+          "type": "number",
+          "description": "typical seconds a graphic stays up"
+        },
+        "busy": {
+          "enum": [
+            "one thing at a time",
+            "two layers",
+            "stacked"
+          ]
+        }
       }
     },
     "layout": {
       "type": "object",
-      "required": ["mainTypeSize", "margins"],
+      "required": [
+        "mainTypeSize",
+        "margins"
+      ],
       "properties": {
-        "mainTypeSize": { "type": "number", "description": "main type cap height as a share of frame height, e.g. 0.085" },
-        "margins": { "type": "number", "description": "edge margin as a share of the frame's short side, e.g. 0.06" },
-        "anchor": { "enum": ["centred", "lower-third", "upper-third", "left", "right", "full-bleed"] },
-        "person": { "enum": ["full-frame", "corner", "cut-out", "beside", "none"] },
-        "cells": { "type": "array", "description": "measured/layout.json: the colour grid, row 0 at the top", "items": { "type": "array", "items": { "$ref": "#/$defs/hex" } } }
+        "mainTypeSize": {
+          "type": "number",
+          "description": "main type cap height as a share of frame height, e.g. 0.085"
+        },
+        "margins": {
+          "type": "number",
+          "description": "edge margin as a share of the frame's short side, e.g. 0.06"
+        },
+        "anchor": {
+          "enum": [
+            "centred",
+            "lower-third",
+            "upper-third",
+            "left",
+            "right",
+            "full-bleed"
+          ]
+        },
+        "person": {
+          "enum": [
+            "full-frame",
+            "corner",
+            "cut-out",
+            "beside",
+            "none"
+          ]
+        },
+        "cells": {
+          "type": "array",
+          "description": "measured/layout.json: the colour grid, row 0 at the top",
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/hex"
+            }
+          }
+        }
       }
     },
     "signatureMoves": {
       "type": "array",
       "maxItems": 3,
-      "items": { "type": "string", "description": "name: what it looks like, when it fires, how it moves" }
+      "items": {
+        "type": "string",
+        "description": "name: what it looks like, when it fires, how it moves"
+      }
     },
-    "never": { "type": "array", "items": { "type": "string" } },
-    "leftOut": { "type": "array", "items": { "type": "string" } }
+    "never": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "leftOut": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
   },
   "$defs": {
-    "hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
     "font": {
       "type": "object",
-      "required": ["family"],
+      "required": [
+        "family"
+      ],
       "properties": {
         "family": {
           "type": "string",
-          "enum": ["Inter", "Montserrat", "Outfit", "Nunito", "Oswald", "League Gothic", "Archivo Black", "Space Mono", "IBM Plex Mono", "JetBrains Mono", "EB Garamond", "Playfair Display", "Source Code Pro", "Roboto", "Open Sans", "Lato", "Poppins"]
+          "enum": [
+            "Inter",
+            "Montserrat",
+            "Outfit",
+            "Nunito",
+            "Oswald",
+            "League Gothic",
+            "Archivo Black",
+            "Space Mono",
+            "IBM Plex Mono",
+            "JetBrains Mono",
+            "EB Garamond",
+            "Playfair Display",
+            "Source Code Pro",
+            "Roboto",
+            "Open Sans",
+            "Lato",
+            "Poppins"
+          ]
         },
-        "weight": { "type": "integer", "minimum": 100, "maximum": 900 },
-        "tracking": { "type": "number", "description": "em, e.g. -0.02" },
-        "uppercase": { "type": "boolean" }
+        "weight": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 900
+        },
+        "tracking": {
+          "type": "number",
+          "description": "em, e.g. -0.02"
+        },
+        "uppercase": {
+          "type": "boolean"
+        }
       }
     },
     "move": {
       "type": "object",
-      "required": ["kind", "seconds", "ease"],
+      "required": [
+        "kind",
+        "seconds",
+        "ease"
+      ],
       "properties": {
-        "kind": { "enum": ["fade", "slide-up", "slide-left", "pop", "scale", "type-on", "mask-wipe", "count-up", "stagger"] },
-        "seconds": { "type": "number", "minimum": 0.05, "maximum": 3 },
-        "ease": { "type": "string", "description": "a GSAP ease name: power3.out, back.out(2), exponential.in, none…" },
-        "distance": { "type": "number", "description": "design units (px at 1080 height) the element travels" },
-        "stagger": { "type": "number", "description": "seconds between items, for lists" }
+        "kind": {
+          "enum": [
+            "fade",
+            "slide-up",
+            "slide-left",
+            "pop",
+            "scale",
+            "type-on",
+            "mask-wipe",
+            "count-up",
+            "stagger",
+            "cut"
+          ]
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "ease": {
+          "type": "string",
+          "description": "a GSAP ease name: power3.out, back.out(2), exponential.in, none…"
+        },
+        "distance": {
+          "type": "number",
+          "description": "design units (px at 1080 height) the element travels"
+        },
+        "stagger": {
+          "type": "number",
+          "description": "seconds between items, for lists"
+        }
       }
     }
   }

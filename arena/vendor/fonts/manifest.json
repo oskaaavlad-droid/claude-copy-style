@@ -1,5 +1,5 @@
 {
-  "note": "Vendored from @fontsource (SIL OFL). These families work by name in every example and in FFmpeg drawtext.",
+  "note": "Vendored from @fontsource (SIL OFL). These families work by name in every example and in FFmpeg drawtext. Latin, Latin-Ext and Cyrillic subsets are included (examples can be in Russian).",
   "families": [
     {
       "family": "Inter",
@@ -10,28 +10,98 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-500-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-800-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-latin-ext-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-cyrillic-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/inter/inter-cyrillic-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -43,28 +113,98 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-400-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-800-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-latin-ext-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-cyrillic-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/montserrat/montserrat-cyrillic-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -76,28 +216,67 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-400-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-800-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/outfit/outfit-latin-ext-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext"
       ]
     },
     {
@@ -109,28 +288,98 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-400-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-800-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-latin-ext-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-cyrillic-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/nunito/nunito-cyrillic-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -142,23 +391,80 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-700-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/oswald/oswald-cyrillic-700-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -170,8 +476,19 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/league-gothic/league-gothic-latin-400-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/league-gothic/league-gothic-latin-ext-400-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext"
       ]
     },
     {
@@ -183,8 +500,19 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/archivo-black/archivo-black-latin-400-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/archivo-black/archivo-black-latin-ext-400-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext"
       ]
     },
     {
@@ -196,13 +524,31 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/space-mono/space-mono-latin-400-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/space-mono/space-mono-latin-700-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/space-mono/space-mono-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/space-mono/space-mono-latin-ext-700-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext"
       ]
     },
     {
@@ -214,23 +560,80 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-700-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/ibm-plex-mono/ibm-plex-mono-cyrillic-700-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -242,28 +645,98 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-800-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/jetbrains-mono/jetbrains-mono-cyrillic-800-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -275,28 +748,98 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-800-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/eb-garamond/eb-garamond-cyrillic-800-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -308,33 +851,116 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-800-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-latin-ext-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-cyrillic-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/playfair-display/playfair-display-cyrillic-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -346,23 +972,80 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-700-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/source-code-pro/source-code-pro-cyrillic-700-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -374,23 +1057,80 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-500-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-700-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-latin-ext-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/roboto/roboto-cyrillic-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -402,28 +1142,98 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-800-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-cyrillic-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-cyrillic-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-cyrillic-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-cyrillic-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "cyrillic",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/open-sans/open-sans-cyrillic-800-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "cyrillic"
       ]
     },
     {
@@ -435,18 +1245,43 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/lato/lato-latin-400-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/lato/lato-latin-700-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/lato/lato-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/lato/lato-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/lato/lato-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/lato/lato-latin-ext-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext"
       ]
     },
     {
@@ -458,33 +1293,79 @@
         {
           "weight": 400,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-400-normal.woff2"
         },
         {
           "weight": 500,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-500-normal.woff2"
         },
         {
           "weight": 600,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-600-normal.woff2"
         },
         {
           "weight": 700,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-700-normal.woff2"
         },
         {
           "weight": 800,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-800-normal.woff2"
         },
         {
           "weight": 900,
           "style": "normal",
+          "subset": "latin",
           "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-900-normal.woff2"
+        },
+        {
+          "weight": 400,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-ext-400-normal.woff2"
+        },
+        {
+          "weight": 500,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-ext-500-normal.woff2"
+        },
+        {
+          "weight": 600,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-ext-600-normal.woff2"
+        },
+        {
+          "weight": 700,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-ext-700-normal.woff2"
+        },
+        {
+          "weight": 800,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-ext-800-normal.woff2"
+        },
+        {
+          "weight": 900,
+          "style": "normal",
+          "subset": "latin-ext",
+          "file": "/home/user/claude-copy-style/arena/vendor/fonts/poppins/poppins-latin-ext-900-normal.woff2"
         }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext"
       ]
     }
   ]

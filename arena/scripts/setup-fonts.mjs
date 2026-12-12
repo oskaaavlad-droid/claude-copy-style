@@ -29,7 +29,7 @@ const FAMILIES = {
 };
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-const manifest = { note: 'Vendored from @fontsource (SIL OFL). These families work by name in every example and in FFmpeg drawtext.', families: [] };
+const manifest = { note: 'Vendored from @fontsource (SIL OFL). These families work by name in every example and in FFmpeg drawtext. Latin, Latin-Ext and Cyrillic subsets are included (examples can be in Russian).', families: [] };
 fs.mkdirSync(FONTS_DIR, { recursive: true });
 let copied = 0, missing = [];
 
@@ -41,14 +41,18 @@ for (const [family, [pkg, weights, role]] of Object.entries(FAMILIES)) {
   const s = slug(family);
   const outDir = path.join(FONTS_DIR, s);
   fs.mkdirSync(outDir, { recursive: true });
-  const entry = { family, slug: s, package: `@fontsource/${pkg}`, role, files: [] };
-  for (const w of weights) {
-    const name = `${pkg}-latin-${w}-normal.woff2`;
-    const src = path.join(filesDir, name);
-    if (!fs.existsSync(src)) continue;
-    fs.copyFileSync(src, path.join(outDir, name));
-    entry.files.push({ weight: w, style: 'normal', file: path.join(outDir, name) });
-    copied++;
+  const entry = { family, slug: s, package: `@fontsource/${pkg}`, role, files: [], subsets: [] };
+  // latin first, then latin-ext and cyrillic when the family ships them: rendering Russian text needs them
+  for (const subset of ['latin', 'latin-ext', 'cyrillic']) {
+    for (const w of weights) {
+      const name = `${pkg}-${subset}-${w}-normal.woff2`;
+      const src = path.join(filesDir, name);
+      if (!fs.existsSync(src)) continue;
+      fs.copyFileSync(src, path.join(outDir, name));
+      entry.files.push({ weight: w, style: 'normal', subset, file: path.join(outDir, name) });
+      if (!entry.subsets.includes(subset)) entry.subsets.push(subset);
+      copied++;
+    }
   }
   // keep the licence beside the fonts
   for (const lic of ['LICENSE', 'LICENSE.txt']) {

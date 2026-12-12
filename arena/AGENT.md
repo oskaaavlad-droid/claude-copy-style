@@ -30,7 +30,7 @@ If `.vendor/` or `node_modules/` are missing (a fresh sandbox), run `npm run set
 | PyAV | `.vendor/py` (venv) | `scripts/venv.sh` | exact probing (rotation, real frame rate) in 5 ms |
 | yt-dlp | `.vendor/bin/yt-dlp` → venv | `scripts/venv.sh` | installed; **Arena's network blocks YouTube** (see §1) |
 | GSAP 3.15.0 | `vendor/gsap/gsap.min.js` | copied from HyperFrames' own vendored copy | cdn.jsdelivr.net is blocked; the template must load it locally |
-| 17 font families | `vendor/fonts/` | `scripts/setup-fonts.mjs` from @fontsource | no Google Fonts; all SIL OFL, all real files |
+| 17 font families | `vendor/fonts/` (shared) → copied into `example/assets/fonts/` | `scripts/setup-fonts.mjs` from @fontsource | no Google Fonts; all SIL OFL; HyperFrames rejects `../` asset paths, so each project carries the files it uses |
 | fontconfig | `.vendor/fontconfig.xml` | setup | lets FFmpeg `drawtext` use the same fonts |
 | env.json | `.vendor/env.json` | setup | one source of truth for binary paths; every command reads it |
 | shell links | `/usr/local/bin/{ffmpeg,yt-dlp}` | setup (symlinks) | plain commands work in the shell too; never overwrites a real binary |
@@ -97,7 +97,8 @@ Sections, and where each number comes from:
 node ../../bin/cs-card.mjs validate .      # ❌ = wrong type/hex/family or a number that contradicts the measurements
 node ../../bin/cs-card.mjs preview .       # renders style/style-card.html → present_file it
 node ../../bin/cs-card.mjs families        # the 17 families with weights
-node ../../bin/cs-card.mjs fonts-css .     # regenerates example/assets/fonts/fonts.css
+node ../../bin/cs-card.mjs fonts-css .     # copies woff2 + fonts.css beside the stylesheet (all 17 families)
+node ../../bin/cs-card.mjs fonts-css . --families "Inter"   # only what the example uses: 360 KB instead of 3.5 MB
 ```
 
 ## 4. Example: build, look, render

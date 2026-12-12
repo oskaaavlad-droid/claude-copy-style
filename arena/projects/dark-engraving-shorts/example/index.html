@@ -1,0 +1,196 @@
+<!doctype html>
+<!--
+  Пример в стиле проекта dark-engraving-shorts (см. ../style-card.md, ../style/style-card.json).
+
+  Скопировано из референса (измерено, не «на глаз»):
+    · поле #0B100F со статичным звёздным зерном; камера не двигается, всё движение — только проявления;
+    · одна гравюрная «пластина» на кадр, три типа кадра: вырез на чёрном поле, вырез на зелёной карточке
+      с лучами, гравюра в прямоугольной рамке #3F925F;
+    · подпись одной строкой на 72 % высоты, все слова заглавными, Inter 800, одно слово зелёным,
+      слова появляются по одному (0.16 с), строка не уезжает;
+    · зелёное число сверху (8–18 % высоты) с мелкой подписью под ним в разрядку;
+    · монтаж: резкие склейки, вход пластины — мягкое проявление 0.2 с, выход — резкий кат;
+    · вспышка на 1–2 кадра перед зелёной карточкой;
+    · финал — счётчик 0 → число за ~1.2 с (power2.out).
+
+  Своё (не из референса): тема — чтение; свои слова и цифры; пластины нарисованы заново
+  (сгенерированы гравюры, переведены в «чернильный» слой с альфой); кадры референса не используются.
+
+  Ритм: референс — 22 склейки в минуту (средний план 2.6 с). Бесплатная версия делает примеры до 10 с,
+  и на 10 с шесть кадров дают 36 склеек/мин — плотнее источника. Это осознанное отклонение:
+  в 10 с иначе не показать все три типа кадра. Числа стиля — в style-card, не в этом файле.
+-->
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>dark-engraving-shorts — пример</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/fonts/fonts.css" />
+<style>
+  :root{
+    --bg:#0B100F;
+    --ink:#F8F8F8;
+    --green:#3F925F;
+    --mint:#BDF2D2;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg)}
+  #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg);
+        color:var(--ink);font-family:'Inter',sans-serif}
+  .fill{position:absolute;inset:0}
+
+  /* поле: почти чёрное, статичное звёздное зерно (детерминировано, без анимации) */
+  .field{position:absolute;inset:0;
+    background:radial-gradient(1300px 1020px at 50% 42%,#121B18 0%,#0D1311 46%,#0B100F 72%,#090E0D 100%)}
+  .stars{position:absolute;inset:0;opacity:.5;background-image:
+    radial-gradient(1.6px 1.6px at 11% 14%,#87A391 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 79% 7%,#93B09E 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 33% 26%,#7C978A 50%,transparent 51%),
+    radial-gradient(1.6px 1.6px at 63% 33%,#87A391 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 88% 21%,#93B09E 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 22% 47%,#7C978A 50%,transparent 51%),
+    radial-gradient(1.6px 1.6px at 47% 12%,#93B09E 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 70% 55%,#87A391 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 16% 68%,#7C978A 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 84% 72%,#93B09E 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 38% 86%,#87A391 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 60% 91%,#7C978A 50%,transparent 51%)}
+
+  /* ---------- тип 1: гравюра в прямоугольной зелёной рамке ---------- */
+  .plate-box{position:absolute;left:50%;margin-left:-400px;width:800px;height:640px;
+    border:5px solid var(--green);background:#0A0F0E;overflow:hidden;
+    box-shadow:0 0 0 1px rgba(41,220,97,.35),0 0 22px rgba(63,146,95,.7),0 0 56px rgba(63,146,95,.30)}
+  .plate-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+
+  /* ---------- тип 2 и 3: «вырез» — пластина с альфой прямо на поле / на карточке ---------- */
+  .cut{position:absolute;left:50%;top:330px;width:700px;height:800px;margin-left:-350px}
+  .cut img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;
+    filter:drop-shadow(0 0 5px rgba(41,220,97,.85)) drop-shadow(0 0 18px rgba(63,146,95,.75)) drop-shadow(0 0 40px rgba(63,146,95,.35))}
+  .cut.oval{left:50%;top:420px;width:660px;height:760px;margin-left:-330px}
+  .cut.oval::before{content:'';position:absolute;inset:-3px;border-radius:50%;
+    box-shadow:inset 0 0 0 3px rgba(41,220,97,.55),inset 0 0 40px rgba(63,146,95,.9)}
+  .cut.oval img{clip-path:ellipse(49% 49% at 50% 50%)}
+
+  /* ---------- зелёная карточка с лучами ---------- */
+  .card{position:absolute;inset:0;
+    background:radial-gradient(circle at 50% 55%,#48A169 0%,#3F965C 34%,#358850 62%,#2B7844 84%,#227038 100%)}
+  .rays{position:absolute;inset:-25%;
+    background:repeating-conic-gradient(from 0deg at 50% 50%,
+      rgba(193,255,214,.075) 0deg 1.05deg, rgba(0,0,0,0) 1.05deg 7.2deg)}
+
+  /* ---------- подпись: одна строка на 71 % высоты ---------- */
+  .cap{position:absolute;left:0;right:0;top:1352px;height:120px;display:flex;
+       align-items:center;justify-content:center;gap:.30em;white-space:nowrap;
+       font:800 86px/1 'Inter',sans-serif;letter-spacing:.012em;text-transform:uppercase;
+       text-shadow:0 3px 14px rgba(0,0,0,.55)}
+  .cap .g{color:var(--green)}
+  .cap .m{color:var(--mint)}
+  .cap.on-green{text-shadow:0 3px 16px rgba(8,38,22,.45)}
+  .cap.on-green .g{color:var(--mint)}
+
+  /* ---------- число сверху: 8–18 % высоты ---------- */
+  .num{position:absolute;left:0;right:0;top:170px;text-align:center;color:#57AE78;
+       font:800 126px/1 'Inter',sans-serif;letter-spacing:-.012em;text-transform:uppercase}
+  .num .lbl{display:block;margin-top:18px;color:#3E8C5C;
+       font:700 40px/1 'Inter',sans-serif;letter-spacing:.22em}
+
+  .white{position:absolute;inset:0;background:#EFF1EE}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="dark-engraving" data-width="1080" data-height="1920"
+     data-fps="30" data-rate="30" data-start="0" data-duration="10" data-shape="vertical">
+
+  <!-- поле на всю длину -->
+  <div id="bg" class="clip fill" data-start="0" data-duration="10" data-track-index="0" style="z-index:0">
+    <div class="field"></div><div class="stars"></div>
+  </div>
+
+  <!-- 1 · 0.0–2.4 · вырез на чёрном поле · «НИКТО НЕ ЧИТАЕТ» -->
+  <div id="s1" class="clip fill" data-start="0" data-duration="2.4" data-track-index="1" style="z-index:2">
+    <div class="cut" style="top:320px;width:640px;height:800px;margin-left:-320px">
+      <img src="assets/plates/book-pl.webp" alt="гравюра: раскрытая книга">
+    </div>
+    <div class="cap"><span>НИКТО</span><span class="g">НЕ ЧИТАЕТ</span></div>
+  </div>
+
+  <!-- 2 · 2.4–4.4 · овал с волной-глазом + зелёное число сверху -->
+  <div id="s2" class="clip fill" data-start="2.4" data-duration="2.0" data-track-index="2" style="z-index:3">
+    <div class="num">12<span class="lbl">МИНУТ В ДЕНЬ</span></div>
+    <div class="cut oval"><img src="assets/plates/eye-pl.webp" alt="гравюра: глаз"></div>
+    <div class="cap">ВСЕГО <span class="g">12 МИНУТ</span></div>
+  </div>
+
+  <!-- 3 · 4.4–4.47 · вспышка -->
+  <div id="flash" class="clip fill" data-start="4.4" data-duration="0.07" data-track-index="9" style="z-index:20">
+    <div class="white"></div>
+  </div>
+
+  <!-- 4 · 4.47–6.5 · зелёная карточка с лучами · сердце вырезом -->
+  <div id="s3" class="clip fill" data-start="4.47" data-duration="1.03" data-track-index="4" style="z-index:5">
+    <div class="card"><div class="rays"></div></div>
+    <div class="cut" style="top:400px;width:600px;height:740px;margin-left:-300px">
+      <img src="assets/plates/heart-pl.webp" alt="гравюра: сердце">
+    </div>
+    <div class="cap on-green"><span>ЭТО</span><span class="g">300 СЛОВ</span></div>
+  </div>
+
+  <!-- 5 · 6.5–8.2 · гравюра в зелёной рамке на чёрном поле -->
+  <div id="s4" class="clip fill" data-start="5.50" data-duration="1.70" data-track-index="5" style="z-index:6">
+    <div class="plate-box" style="top:250px;height:820px;width:620px;margin-left:-310px">
+      <img src="assets/plates/reader-pl.webp" alt="гравюра: человек читает при свече">
+    </div>
+    <div class="cap"><span>ПРОСТО</span><span class="g">ЧИТАЕТ</span></div>
+  </div>
+
+  <!-- 6 · 8.2–10 · счётчик: зелёное число сверху, книга вырезом ниже -->
+  <div id="s5" class="clip fill" data-start="7.20" data-duration="2.8" data-track-index="6" style="z-index:7">
+    <div class="num" id="numBox"><span id="num">0</span><span class="lbl">СТРАНИЦ В ГОД</span></div>
+    <div class="cut" style="top:560px;width:540px;height:660px;margin-left:-270px">
+      <img src="assets/plates/book-pl.webp" alt="">
+    </div>
+    <div class="cap">ПРОСТО <span class="g">ЧИТАЙ</span></div>
+  </div>
+
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+
+  // вход пластины: мягкое проявление 0.2 с, без движения камеры
+  const plateIn = (sel, at) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.20, ease: 'power1.out' }, at);
+  plateIn('#s1 .cut', 0.02);
+  plateIn('#s2 .cut', 2.42);
+  plateIn('#s3 .cut', 4.48);
+  plateIn('#s4 .plate-box', 5.52);
+  plateIn('#s5 .cut', 7.22);
+
+  // слово-в-слово: слово за 0.16 с, следующее — через 0.22 с, строка не сдвигается
+  const words = (sel, at) => {
+    gsap.utils.toArray(sel + ' .cap > span').forEach((el, i) =>
+      tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.16, ease: 'power1.out' }, at + i * 0.22));
+  };
+  words('#s1', 0.10);
+  words('#s2', 2.52);
+  words('#s3', 4.56);
+  words('#s4', 5.60);
+  words('#s5', 7.30);
+
+  // число проявляется вместе с кадром
+  tl.fromTo('#s2 .num', { opacity: 0 }, { opacity: 1, duration: 0.20, ease: 'power1.out' }, 2.46);
+
+  // счётчик: 0 → 20 000 за 1.2 с, power2.out, затем держим круглое число
+  const c = { v: 0 };
+  const el = document.getElementById('num');
+  const fmt = n => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  tl.fromTo('#s5 .num', { opacity: 0 }, { opacity: 1, duration: 0.20, ease: 'power1.out' }, 7.24);
+  tl.to(c, {
+    v: 20000, duration: 1.55, ease: 'power2.out',
+    onUpdate: () => { el.textContent = fmt(c.v); }
+  }, 7.30);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines['dark-engraving'] = tl;
+</script>
+</body>
+</html>

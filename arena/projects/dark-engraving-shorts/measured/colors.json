@@ -1,0 +1,80 @@
+{
+  "note": "share = % of all pixels sampled; footage colours (skin, a room) count too, so read them against the sheets | \"sampled\" holds exact raw-RGB reads that bypass the 4-bit binner; the validator accepts them too.",
+  "from": 0,
+  "to": 60,
+  "main": [
+    {
+      "hex": "#0B100F",
+      "share": 63.8,
+      "saturated": false
+    },
+    {
+      "hex": "#2F3231",
+      "share": 5.6,
+      "saturated": false
+    },
+    {
+      "hex": "#5F605F",
+      "share": 5.5,
+      "saturated": false
+    },
+    {
+      "hex": "#338353",
+      "share": 4.7,
+      "saturated": true
+    },
+    {
+      "hex": "#A1A4A2",
+      "share": 4.1,
+      "saturated": false
+    },
+    {
+      "hex": "#828282",
+      "share": 3.9,
+      "saturated": false
+    },
+    {
+      "hex": "#BFC3C0",
+      "share": 3.1,
+      "saturated": false
+    },
+    {
+      "hex": "#4DA26E",
+      "share": 2.4,
+      "saturated": true
+    }
+  ],
+  "accents": [
+    {
+      "hex": "#1A6137",
+      "share": 0.9,
+      "saturated": true
+    }
+  ],
+  "sampled": [
+    {
+      "hex": "#F8F8F8",
+      "share": 2.1,
+      "role": "type",
+      "note": "caption glyph centre, raw-RGB count over 10 frames (180x320) from both references: the most common near-white"
+    },
+    {
+      "hex": "#29DC61",
+      "share": 0.2,
+      "role": "second accent",
+      "note": "brightest saturated glow core, raw-RGB over 10 frames (the 4-bit binner never reaches it)"
+    },
+    {
+      "hex": "#17C782",
+      "share": 0.2,
+      "role": "second accent",
+      "note": "second-brightest glow pixel (frame 13.5 s)"
+    },
+    {
+      "hex": "#3F925F",
+      "share": 1.0,
+      "role": "accent",
+      "note": "glow body around objects, raw-RGB sample at the statue's edge in frame 3.0 s"
+    }
+  ]
+}

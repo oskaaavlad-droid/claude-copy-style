@@ -1,0 +1,28 @@
+{
+  "note": "each tile's time in seconds, left to right, top to bottom",
+  "cols": 8,
+  "rows": 4,
+  "pages": [
+    {
+      "sheet": "measured/sheets/14.8-16.2s@12fps-01.jpg",
+      "tiles": [
+        14.8,
+        14.883,
+        14.967,
+        15.05,
+        15.133,
+        15.217,
+        15.3,
+        15.383,
+        15.467,
+        15.55,
+        15.633,
+        15.717,
+        15.8,
+        15.883,
+        15.967,
+        16.05
+      ]
+    }
+  ]
+}

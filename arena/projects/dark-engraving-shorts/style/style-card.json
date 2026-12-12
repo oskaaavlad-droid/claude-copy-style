@@ -1,0 +1,174 @@
+{
+  "schema": "style-card/1.0",
+  "name": "dark-engraving-shorts",
+  "status": "verified",
+  "reference": {
+    "source": "arena/reference-videos/Берег видят только те кто плывёт мотивация shorts саморазвитие история [get-save.com].mp4",
+    "link": null,
+    "title": "Берег видят только те, кто плывёт (мотивационный shorts)",
+    "creator": "—",
+    "studied": "0:00-1:00 (of 1:03.4)",
+    "shape": "vertical",
+    "fps": 30,
+    "totalDuration": 63.45,
+    "note": "Second reference of the same template: 'Нет сил / Положите руку на грудь' — measured in projects/dark-engraving-shorts-2. Both share every number within a few percent."
+  },
+  "palette": {
+    "background": "#0B100F",
+    "type": "#F8F8F8",
+    "accent": "#3F925F",
+    "accentBright": "#29DC61",
+    "engraving": "#BFC3C0",
+    "card": "#0B100F",
+    "measured": [
+      {
+        "hex": "#0B100F",
+        "share": 63.8,
+        "role": "background",
+        "note": "near-black field with star grain; 64 % of pixels"
+      },
+      {
+        "hex": "#3F925F",
+        "share": 4.7,
+        "role": "accent",
+        "note": "green glow around every object + highlighted words"
+      },
+      {
+        "hex": "#29DC61",
+        "share": 0.3,
+        "role": "second accent",
+        "note": "brightest saturated glow core (raw-RGB, 10 frames, both references); the halo fades through #3F925F to the plate edge"
+      },
+      {
+        "hex": "#BFC3C0",
+        "share": 3.1,
+        "role": "other",
+        "note": "the engravings' light grey (monochrome artwork)"
+      },
+      {
+        "hex": "#F3F4F5",
+        "share": 0.4,
+        "role": "type",
+        "note": "white caption; read from the frames where the text row is (thin glyphs are a small pixel share)"
+      },
+      {
+        "hex": "#15502E",
+        "share": 1.5,
+        "role": "other",
+        "note": "the green CARD: a darker field with ray beams (#3F925F-adjacent, measured at t=3.02 as #15502E mean with beams)"
+      },
+      {
+        "hex": "#3F925F",
+        "share": 4.7,
+        "role": "accent",
+        "note": "mean of the saturated-green pixels (the palette binner merges it to #338353 at 4-bit precision)"
+      },
+      {
+        "hex": "#F3F4F5",
+        "share": 0.4,
+        "role": "type",
+        "note": "white caption measured on the caption row at t=20.95 s (#E5E4E4 core, #F3F4F5 glyph centre)"
+      },
+      {
+        "hex": "#338353",
+        "share": 4.7,
+        "role": "accent",
+        "note": "the 4-bit binner merges #3F925F into this bin; the source accent measured by raw-RGB sampling is #3F925F"
+      }
+    ]
+  },
+  "typography": {
+    "display": {
+      "family": "Inter",
+      "weight": 800,
+      "tracking": 0.0,
+      "uppercase": true
+    },
+    "body": {
+      "family": "Inter",
+      "weight": 700,
+      "tracking": 0.0,
+      "uppercase": true
+    },
+    "notes": "One heavy grotesque, all caps, plain spacing. Close match: Inter 700/800. The reference's sub is likely a Cyrillic grotesque (Suisse/Helvetica-like); Inter is the closest vendored family.",
+    "language": "ru"
+  },
+  "motion": {
+    "entrance": {
+      "kind": "fade",
+      "seconds": 0.18,
+      "ease": "power1.out",
+      "note": "captions come up word by word, each word swapping in place (12 fps burst at 19.4 s: word changes every ~0.2 s)"
+    },
+    "exit": {
+      "kind": "cut",
+      "seconds": 0,
+      "ease": "none",
+      "note": "no exits: a new word or a new object is cut in"
+    },
+    "transition": {
+      "kind": "cut",
+      "seconds": 0
+    },
+    "camera": {
+      "kind": "still",
+      "resolution": 1
+    },
+    "card": {
+      "kind": "flash",
+      "sequence": "white card 1 frame -> green full-frame card",
+      "seconds": 0.06,
+      "note": "measured at 53.9 s and 15.9 s: the white plate is a 1-2 frame flash, then the green card holds"
+    },
+    "countUp": {
+      "enabled": true,
+      "ease": "power2.out",
+      "note": "0 counts up on a white/green plate, digits flicker: ~660k -> 100k over ~1.5 s"
+    }
+  },
+  "rhythm": {
+    "cutsPerMinute": 22,
+    "averageShot": 2.6,
+    "shortestShot": 0.6,
+    "longestShot": 6.93,
+    "holdMedian": 0.37,
+    "graphicDuration": 2.4,
+    "busy": "one thing at a time",
+    "structure": "word-by-word captions cross ~2 cuts; every 3rd-4th shot a new engraving object; every ~12-15 s a full-frame green card; ends on the hero image + the closing line"
+  },
+  "layout": {
+    "mainTypeSize": 0.085,
+    "margins": 0.06,
+    "anchor": "lower-third",
+    "person": "none",
+    "captionRow": "y 72.2-75.0 % of the frame (measured on 10 frames across both references; spread 2.8 points), centred, one line",
+    "object": "plate spans 24-60 % H in the framed type and 17-70 % H in the cut-out/card types; cut-outs carry a 3-4 px green glow",
+    "number": "top 8-18 %%, green, twice the caption size, small caption label under it",
+    "cardText": "big number centred, caption line under it",
+    "grid": "6x8 layout map in measured/layout.json",
+    "captionTypeSize": 0.028,
+    "frameTypes": [
+      "cut-out on the black starfield: engraving cut along its contour, neon-green glow, object 17-70 % H",
+      "framed engraving: rectangular plate inside a thin #3F925F border on the black field, plate 24-60 % H",
+      "green ray card: full-frame #3F925F field with radial beams, holding either a cut-out or a big number; entered through a 1-2 frame white flash"
+    ]
+  },
+  "signatureMoves": [
+    "Word-by-word caption: two or three words in white, one word painted green; the next word replaces it in place, no motion (0.2 s per word).",
+    "Green glow cut-out: every engraving object floats on the black field with a neon-green outline/glow, edges soft.",
+    "Number over object: a green number (1000 / 17 000 / 100 000 / 55 %) at 8-18 % height, with a tracked-out caption under it."
+  ],
+  "never": [
+    "no music-video flashes, no whip pans, no zooms",
+    "never two objects at once",
+    "never more than one accent colour",
+    "no serif, no lowercase captions",
+    "no camera movement: the frame is still; the change is the cut"
+  ],
+  "leftOut": [
+    "the real engravings (the source objects are hand-drawn; the example uses CSS/SVG engraved plates)",
+    "the exact font (Inter is a close match)",
+    "the source's voiceover and music",
+    "the red strike-through marks (used rarely in the source: 'БОЛГАННЧЕНЬЕ' crossed out) — kept in the example as an optional primitive"
+  ]
+}
